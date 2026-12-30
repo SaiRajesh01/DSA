@@ -5,17 +5,17 @@
   "brandingTemplateVersion": 1,
   "repository": "SaiRajesh01/DSA",
   "account": "SaiRajesh01",
-  "uniqueProblems": 4,
+  "uniqueProblems": 5,
   "difficulty": {
-    "easy": 1,
+    "easy": 2,
     "hard": 0,
     "medium": 3,
     "unknown": 0
   },
   "languages": {
-    "Python": 4
+    "Python": 5
   },
   "platforms": {
-    "leetcode": 4
+    "leetcode": 5
   }
 }
