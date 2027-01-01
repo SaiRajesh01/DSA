@@ -17,9 +17,9 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **5** |
+| Problems solved | **6** |
 | Primary language | **Python** |
-| Current streak | **0 days** |
+| Current streak | **1 days** |
 | Longest streak | **5 days** |
 
 </details>
@@ -30,7 +30,7 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">5</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">6</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
@@ -49,16 +49,16 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>2</strong></td><td align="right">40.0%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>3</strong></td><td align="right">60.0%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>2</strong></td><td align="right">33.3%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>4</strong></td><td align="right">66.7%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>⚪ Unknown</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>5</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>6</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Python</strong></td><td align="right">5</td><td align="right">100.0%</td><td>`██████`</td></tr>
+<tr><td><strong>Python</strong></td><td align="right">6</td><td align="right">100.0%</td><td>`██████`</td></tr>
 </table>
 </details>
 
@@ -73,8 +73,8 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Active coding days (last 12 months) | **5** |
-| Current coding streak | **0 days** |
+| Active coding days (last 12 months) | **6** |
+| Current coding streak | **1 days** |
 | Longest coding streak | **5 days** |
 
 </details>
@@ -100,7 +100,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 5 remaining.
+Next milestone: **10 problems** — 4 remaining.
 
 </details>
 
@@ -110,16 +110,16 @@ Next milestone: **10 problems** — 5 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/palindrome-number/description/">9. Palindrome Number ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>🐍 Python</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0009-palindrome-number/0009-palindrome-number.py">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/count-number-of-nice-subarrays/">1248. Count Number of Nice Subarrays ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/string-to-integer-atoi/description/">8. String to Integer (atoi) ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/description/">3. Longest Substring Without Repeating Characters ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/two-sum/">1. Two Sum ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>🐍 Python</kbd></td><td>26 Dec 2026</td><td><a href="LeetCode/0001-two-sum/0001-two-sum.py">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/">19. Remove Nth Node From End of List ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>01 Jan 2027</td><td><a href="LeetCode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/palindrome-number/description/">9. Palindrome Number ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>🐍 Python</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0009-palindrome-number/0009-palindrome-number.py">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/count-number-of-nice-subarrays/">1248. Count Number of Nice Subarrays ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/string-to-integer-atoi/description/">8. String to Integer (atoi) ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/description/">3. Longest Substring Without Repeating Characters ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>🐍 Python</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>5 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>6 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -157,10 +157,11 @@ Next milestone: **10 problems** — 5 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟡 Medium (3)</summary>
+<summary align="center">🟡 Medium (4)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [19. Remove Nth Node From End of List](LeetCode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | LeetCode |
 | [1248. Count Number of Nice Subarrays](LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py) | LeetCode |
 | [8. String to Integer (atoi)](LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py) | LeetCode |
 | [3. Longest Substring Without Repeating Characters](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | LeetCode |
@@ -189,10 +190,11 @@ Next milestone: **10 problems** — 5 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🐍 Python (5)</summary>
+<summary align="center">🐍 Python (6)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [19. Remove Nth Node From End of List](LeetCode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | LeetCode |
 | [9. Palindrome Number](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | LeetCode |
 | [1248. Count Number of Nice Subarrays](LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py) | LeetCode |
 | [8. String to Integer (atoi)](LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py) | LeetCode |
@@ -226,6 +228,7 @@ Next milestone: **10 problems** — 5 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [19. 19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/) | [Python](LeetCode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) |
 | [9. 9. Palindrome Number](https://leetcode.com/problems/palindrome-number/description/) | [Python](LeetCode/0009-palindrome-number/0009-palindrome-number.py) |
 | [1248. 1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | [Python](LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py) |
 | [8. 8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/description/) | [Python](LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py) |
@@ -268,7 +271,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 5 Solved Problems</summary>
+<summary align="center">View All 6 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -276,11 +279,12 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Python | 30 Dec 2026 | [Python](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | — |
-| 2 | [1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 29 Dec 2026 | [Python](LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py) | — |
-| 3 | [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/description/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 28 Dec 2026 | [Python](LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py) | — |
-| 4 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 27 Dec 2026 | [Python](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | — |
-| 5 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | <kbd>🟢 Easy</kbd> | Python | 26 Dec 2026 | [Python](LeetCode/0001-two-sum/0001-two-sum.py) | — |
+| 1 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 01 Jan 2027 | [Python](LeetCode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | — |
+| 2 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Python | 30 Dec 2026 | [Python](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | — |
+| 3 | [1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 29 Dec 2026 | [Python](LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.py) | — |
+| 4 | [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/description/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 28 Dec 2026 | [Python](LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.py) | — |
+| 5 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | LeetCode | <kbd>🟡 Medium</kbd> | Python | 27 Dec 2026 | [Python](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | — |
+| 6 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | <kbd>🟢 Easy</kbd> | Python | 26 Dec 2026 | [Python](LeetCode/0001-two-sum/0001-two-sum.py) | — |
 
 </td>
 </tr>
