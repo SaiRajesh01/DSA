@@ -19,7 +19,7 @@
 | --- | ---: |
 | Problems solved | **5** |
 | Primary language | **Python** |
-| Current streak | **5 days** |
+| Current streak | **0 days** |
 | Longest streak | **5 days** |
 
 </details>
@@ -74,7 +74,7 @@
 | Statistic | Value |
 | --- | ---: |
 | Active coding days (last 12 months) | **5** |
-| Current coding streak | **5 days** |
+| Current coding streak | **0 days** |
 | Longest coding streak | **5 days** |
 
 </details>
